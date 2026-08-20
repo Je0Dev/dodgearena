@@ -40,6 +40,7 @@ Unit tests cover the scoring rules and the difficulty ramp.
 | Action           | Keys                      |
 |------------------|---------------------------|
 | Move             | WASD / Arrow keys         |
+| Start            | Enter (title screen)      |
 | Restart          | R (on game-over screen)   |
 
 ## Project layout
