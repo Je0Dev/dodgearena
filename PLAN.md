@@ -53,9 +53,9 @@ difficulty), then the implementations that make them pass. Scripts stay
 - [x] Camera shake on player hits
 - [x] Particle bursts on hits and coin pickups
 - [x] Best score shown on the game over screen
-- [ ] Title screen
-- [ ] README screenshots
+- [x] Title screen
+- [ ] README screenshots (deferred)
 
 ## 9. Export
-- [ ] Export presets + packaged Linux build
-- [ ] Push `main` to `github.com/Je0Dev/dodgearena` (only on user say-so)
+- [x] Export presets + packaged Linux build
+- [x] Push `main` to `github.com/Je0Dev/dodgearena` (only on user say-so)

@@ -35,3 +35,13 @@ project adheres to [Semantic Versioning](https://semver.org/).
   shake on player hits, and particle bursts on hits and coin pickups.
 - Title screen: shows the game name, controls hint, and best score; Enter
   switches to the arena scene.
+
+### Changed
+
+- Coin collection now defers its `monitoring` toggle so it no longer conflicts
+  with the `body_entered` physics callback (`set_deferred`).
+
+### Added
+
+- Linux x86_64 export preset and a `run.sh` launcher for quick starts.
+- A `screenshot.gd` SceneTree helper for regenerating README images.

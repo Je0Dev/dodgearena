@@ -1,14 +1,14 @@
-[gd_scene load_steps=14 format=3 uid="uid://barena0000000scaffold"]
+[gd_scene format=3 uid="uid://clrauro85qhh6"]
 
-[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="1"]
-[ext_resource type="PackedScene" path="res://scenes/enemy.tscn" id="2"]
-[ext_resource type="Script" path="res://scripts/spawner.gd" id="3"]
-[ext_resource type="PackedScene" path="res://scenes/coin.tscn" id="4"]
-[ext_resource type="PackedScene" path="res://scenes/hud.tscn" id="5"]
-[ext_resource type="Script" path="res://scripts/arena.gd" id="6"]
-[ext_resource type="Script" path="res://scripts/coin_spawner.gd" id="7"]
-[ext_resource type="PackedScene" path="res://scenes/game_over.tscn" id="8"]
-[ext_resource type="Script" path="res://scripts/camera_shake.gd" id="9"]
+[ext_resource type="PackedScene" uid="uid://cy8wxpih0k" path="res://scenes/player.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://b5k67wpl4ow7q" path="res://scenes/enemy.tscn" id="2"]
+[ext_resource type="Script" uid="uid://b6lfkxaywor6c" path="res://scripts/spawner.gd" id="3"]
+[ext_resource type="PackedScene" uid="uid://j5ll33k2pfee" path="res://scenes/coin.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://0b7pbkox7gng" path="res://scenes/hud.tscn" id="5"]
+[ext_resource type="Script" uid="uid://fwltvuiat501" path="res://scripts/arena.gd" id="6"]
+[ext_resource type="Script" uid="uid://d3n3usbm6da8k" path="res://scripts/coin_spawner.gd" id="7"]
+[ext_resource type="PackedScene" uid="uid://b7srnldg6nllo" path="res://scenes/game_over.tscn" id="8"]
+[ext_resource type="Script" uid="uid://by0roh5273fdg" path="res://scripts/camera_shake.gd" id="9"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_top"]
 size = Vector2(1280, 20)
@@ -22,63 +22,63 @@ size = Vector2(20, 720)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_right"]
 size = Vector2(20, 720)
 
-[node name="Arena" type="Node2D"]
+[node name="Arena" type="Node2D" unique_id=946424101]
 process_mode = 3
 script = ExtResource("6")
 
-[node name="BorderTop" type="Polygon2D" parent="."]
+[node name="BorderTop" type="Polygon2D" parent="." unique_id=49119335]
 color = Color(0.22, 0.22, 0.32, 1)
 polygon = PackedVector2Array(0, 0, 1280, 0, 1280, 20, 0, 20)
 
-[node name="BorderBottom" type="Polygon2D" parent="."]
+[node name="BorderBottom" type="Polygon2D" parent="." unique_id=728305452]
 color = Color(0.22, 0.22, 0.32, 1)
 polygon = PackedVector2Array(0, 700, 1280, 700, 1280, 720, 0, 720)
 
-[node name="BorderLeft" type="Polygon2D" parent="."]
+[node name="BorderLeft" type="Polygon2D" parent="." unique_id=1875670153]
 color = Color(0.22, 0.22, 0.32, 1)
 polygon = PackedVector2Array(0, 0, 20, 0, 20, 720, 0, 720)
 
-[node name="BorderRight" type="Polygon2D" parent="."]
+[node name="BorderRight" type="Polygon2D" parent="." unique_id=913271481]
 color = Color(0.22, 0.22, 0.32, 1)
 polygon = PackedVector2Array(1260, 0, 1280, 0, 1280, 720, 1260, 720)
 
-[node name="Walls" type="StaticBody2D" parent="."]
+[node name="Walls" type="StaticBody2D" parent="." unique_id=2144000926]
 
-[node name="Top" type="CollisionShape2D" parent="Walls"]
+[node name="Top" type="CollisionShape2D" parent="Walls" unique_id=1761561798]
 position = Vector2(640, 10)
 shape = SubResource("RectangleShape2D_top")
 
-[node name="Bottom" type="CollisionShape2D" parent="Walls"]
+[node name="Bottom" type="CollisionShape2D" parent="Walls" unique_id=258982866]
 position = Vector2(640, 710)
 shape = SubResource("RectangleShape2D_bottom")
 
-[node name="Left" type="CollisionShape2D" parent="Walls"]
+[node name="Left" type="CollisionShape2D" parent="Walls" unique_id=303615367]
 position = Vector2(10, 360)
 shape = SubResource("RectangleShape2D_left")
 
-[node name="Right" type="CollisionShape2D" parent="Walls"]
+[node name="Right" type="CollisionShape2D" parent="Walls" unique_id=154707638]
 position = Vector2(1270, 360)
 shape = SubResource("RectangleShape2D_right")
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=936944093]
 position = Vector2(640, 360)
 script = ExtResource("9")
 
-[node name="Spawner" type="Node2D" parent="."]
+[node name="Spawner" type="Node2D" parent="." unique_id=431950957]
 script = ExtResource("3")
 enemy_scene = ExtResource("2")
 
-[node name="Timer" type="Timer" parent="Spawner"]
+[node name="Timer" type="Timer" parent="Spawner" unique_id=907999435]
 
-[node name="CoinSpawner" type="Node2D" parent="."]
+[node name="CoinSpawner" type="Node2D" parent="." unique_id=787763984]
 script = ExtResource("7")
 coin_scene = ExtResource("4")
 
-[node name="Timer" type="Timer" parent="CoinSpawner"]
+[node name="Timer" type="Timer" parent="CoinSpawner" unique_id=2047062947]
 
-[node name="Player" parent="." instance=ExtResource("1")]
+[node name="Player" parent="." unique_id=314066941 instance=ExtResource("1")]
 position = Vector2(640, 360)
 
-[node name="HUD" parent="." instance=ExtResource("5")]
+[node name="HUD" parent="." unique_id=2037795808 instance=ExtResource("5")]
 
-[node name="GameOver" parent="." instance=ExtResource("8")]
+[node name="GameOver" parent="." unique_id=629684941 instance=ExtResource("8")]
