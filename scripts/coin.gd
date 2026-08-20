@@ -13,8 +13,9 @@ func _ready() -> void:
 
 func _on_body_entered(_body: Node2D) -> void:
 	collected.emit()
-	# Burst and fade out instead of vanishing instantly.
-	monitoring = false
+	# Burst and fade out instead of vanishing instantly. Deferred because the
+	# physics callback blocks direct changes to the Area2D state.
+	set_deferred("monitoring", false)
 	$Body.visible = false
 	$Burst.restart()
 	get_tree().create_timer(Constants.COIN_BURST_SECS).timeout.connect(queue_free)
