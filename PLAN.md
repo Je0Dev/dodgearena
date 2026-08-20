@@ -1,0 +1,57 @@
+# dodgearena gameplay plan
+
+Top-down 2D arena survival in Godot 4.7.2 + GDScript. Work is one commit per
+feature on its own branch; no merge to `main` unless the user explicitly says
+"merge". **Tests are written first** for important features (scoring,
+difficulty), then the implementations that make them pass. Scripts stay
+<= 120 lines.
+
+- `[x]` = implemented
+- `[ ]` = planned
+
+## 0. Setup (done)
+- [x] Install Godot 4.7.2 (`~/bin/godot`, on PATH via `.bashrc`)
+- [x] `git init`, Godot `.gitignore`, initial commit on `main`
+
+## 1. Project docs (done)
+- [x] README, AGENTS, CONSTRAINTS, CONTRIBUTING, PLAN, CHANGELOG, LICENSE (MIT)
+
+## 2. Project scaffold
+- [ ] `project.godot`: window size, main scene, input map
+      (`move_up`/`move_down`/`move_left`/`move_right`)
+- [ ] Folder layout `scenes/`, `scripts/`, `tests/`, `assets/`
+- [ ] `constants.gd`: arena size, player speed, lives, coin value
+
+## 3. Player
+- [ ] `player.tscn` (`CharacterBody2D` + `CollisionShape2D` + placeholder)
+- [ ] `player.gd`: WASD/arrow movement via `_physics_process` + `move_and_slide`
+- [ ] Face movement direction; stay inside the arena walls
+
+## 4. World
+- [ ] `arena.tscn`: background, four `StaticBody2D` walls, `Camera2D`
+- [ ] Main scene wiring arena + player + HUD
+
+## 5. Enemies (test-first)
+- [ ] `tests/test_difficulty.gd`: spawn interval + speed ramp formulas (GUT)
+- [ ] `difficulty.gd` (pure `RefCounted`): interval/speed from score, clamped
+- [ ] `enemy.tscn` (`CharacterBody2D`): spawns at a random edge, homes on player
+- [ ] `spawner` node: `Timer` driven by `difficulty.gd`, more enemies over time
+- [ ] Player hit: lose a life, brief invulnerability blink
+
+## 6. Coins, score & HUD (test-first)
+- [ ] `tests/test_scoring.gd`: coin value, hit deduction, score clamp (GUT)
+- [ ] `scoring.gd` (pure `RefCounted`): score/lives state + signals
+- [ ] `coin.tscn` (`Area2D`): spawns around the arena, despawns on timeout
+- [ ] `hud.tscn` (`CanvasLayer`): score + lives labels fed by signals
+
+## 7. Game over / restart
+- [ ] Game over screen, `R` to restart, best score persisted to a file
+
+## 8. Polish
+- [ ] Particles, screen shake on hit, coin pickup sparkle
+- [ ] Title screen
+- [ ] README screenshots
+
+## 9. Export
+- [ ] Export presets + packaged Linux build
+- [ ] Push `main` to `github.com/Je0Dev/dodgearena` (only on user say-so)

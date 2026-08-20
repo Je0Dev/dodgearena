@@ -1,0 +1,13 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+Format follows [Keep a Changelog](https://keepachangelog.com/) and this
+project adheres to [Semantic Versioning](https://semver.org/).
+
+## Unreleased
+
+### Added
+
+- Project scaffold: Godot 4.7 `.gitignore` and initial commit.
+- Project documentation: README, AGENTS, CONSTRAINTS, CONTRIBUTING, PLAN,
+  this changelog, and the MIT license.
