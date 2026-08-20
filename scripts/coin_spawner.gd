@@ -1,3 +1,4 @@
+class_name CoinSpawner
 extends Node2D
 
 ## Periodically scatters coins around the arena, capped at MAX_COINS, and
@@ -11,6 +12,11 @@ var _coins: Array[Coin] = []
 
 func _ready() -> void:
 	$Timer.timeout.connect(_on_spawn_timer)
+	$Timer.start(Constants.COIN_SPAWN_SECS)
+
+## Fresh-run state: forget living coins and restart the scatter timer.
+func reset() -> void:
+	_coins.clear()
 	$Timer.start(Constants.COIN_SPAWN_SECS)
 
 func _on_spawn_timer() -> void:

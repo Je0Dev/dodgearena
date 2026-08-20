@@ -44,8 +44,10 @@ difficulty), then the implementations that make them pass. Scripts stay
 - [x] `coin.tscn` (`Area2D`): spawns around the arena, despawns on timeout
 - [x] `hud.tscn` (`CanvasLayer`): score + lives labels fed by signals
 
-## 7. Game over / restart
-- [ ] Game over screen, `R` to restart, best score persisted to a file
+## 7. Game over / restart (done)
+- [x] Game over screen with final score; pauses the run
+- [x] `R` restarts: score/lives reset, enemies and coins cleared, player respawns
+- [ ] Best score persisted to a file (moved to polish)
 
 ## 8. Polish
 - [ ] Particles, screen shake on hit, coin pickup sparkle

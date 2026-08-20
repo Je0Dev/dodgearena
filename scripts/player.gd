@@ -40,3 +40,10 @@ func _on_hurt_body(_hurt_body: Node2D) -> void:
 
 func _is_invulnerable() -> bool:
 	return Time.get_ticks_msec() < _invulnerable_until_msec
+
+## Back to spawn conditions for a fresh run.
+func reset() -> void:
+	rotation = 0.0
+	_invulnerable_until_msec = 0
+	visible = true
+	_body.visible = true

@@ -1,3 +1,4 @@
+class_name EnemySpawner
 extends Node2D
 
 ## Spawns homing enemies at the arena edges. Cadence, speed, and the alive cap
@@ -11,6 +12,12 @@ var _time_elapsed: float = 0.0
 
 func _ready() -> void:
 	$Timer.timeout.connect(_on_spawn_timer)
+	$Timer.start(Constants.ENEMY_SPAWN_INTERVAL_BASE)
+
+## Fresh-run state: forget living enemies and restart the ramp.
+func reset() -> void:
+	_enemies.clear()
+	_time_elapsed = 0.0
 	$Timer.start(Constants.ENEMY_SPAWN_INTERVAL_BASE)
 
 func _process(delta: float) -> void:

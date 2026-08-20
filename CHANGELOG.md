@@ -28,3 +28,6 @@ project adheres to [Semantic Versioning](https://semver.org/).
   that emits signals; coins (`Area2D`) scatter around the arena and add score.
 - HUD: a `CanvasLayer` with score and lives labels driven by the Scoring
   signals, wired together by the arena script.
+- Game over & restart: a full-screen overlay reports the final score and
+  pauses the run; `R` resets score/lives, clears enemies and coins, and
+  respawns the player for a fresh run.
