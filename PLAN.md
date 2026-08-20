@@ -31,12 +31,12 @@ difficulty), then the implementations that make them pass. Scripts stay
 - [x] `arena.tscn`: background, four `StaticBody2D` walls, `Camera2D`
 - [x] Main scene wiring arena + player + HUD
 
-## 5. Enemies (test-first)
-- [ ] `tests/test_difficulty.gd`: spawn interval + speed ramp formulas (GUT)
-- [ ] `difficulty.gd` (pure `RefCounted`): interval/speed from score, clamped
-- [ ] `enemy.tscn` (`CharacterBody2D`): spawns at a random edge, homes on player
-- [ ] `spawner` node: `Timer` driven by `difficulty.gd`, more enemies over time
-- [ ] Player hit: lose a life, brief invulnerability blink
+## 5. Enemies (done)
+- [x] `tests/test_difficulty.gd`: spawn interval + speed ramp formulas (GUT)
+- [x] `difficulty.gd` (pure `RefCounted`): interval/speed from score, clamped
+- [x] `enemy.tscn` (`CharacterBody2D`): spawns at a random edge, homes on player
+- [x] `spawner` node: `Timer` driven by `difficulty.gd`, more enemies over time
+- [x] Player hit: lose a life, brief invulnerability blink
 
 ## 6. Coins, score & HUD (test-first)
 - [ ] `tests/test_scoring.gd`: coin value, hit deduction, score clamp (GUT)

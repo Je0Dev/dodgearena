@@ -18,3 +18,9 @@ project adheres to [Semantic Versioning](https://semver.org/).
   and a diamond body that rotates to face the movement direction.
 - World: a fixed 1280x720 arena with four `StaticBody2D` walls, a visible
   border, a static `Camera2D`, and a dark background clear color.
+- Difficulty: a pure, GUT-tested `Difficulty` ramp that turns survival time
+  into enemy spawn cadence, enemy speed, and the max concurrent enemies.
+- Enemies: homing triangles spawned at the arena edges by a `Spawner`, with a
+  GUT test suite for the difficulty ramp.
+- Player damage: a `HurtBox` `Area2D` detects enemies and gives the player a
+  short invulnerability window with a blink effect.
