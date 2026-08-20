@@ -12,4 +12,8 @@ const COIN_VALUE: int = 10
 const COIN_SPAWN_SECS: float = 4.0
 
 const ENEMY_SPEED_BASE: float = 120.0
+const ENEMY_SPEED_MAX: float = 320.0
 const ENEMY_SPAWN_INTERVAL_BASE: float = 2.0
+const ENEMY_SPAWN_INTERVAL_MIN: float = 0.5
+const ENEMY_MAX_ALIVE: int = 8
+const DIFFICULTY_RAMP_SECS: float = 60.0
