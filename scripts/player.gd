@@ -36,6 +36,7 @@ func _on_hurt_body(_hurt_body: Node2D) -> void:
 		return
 	_invulnerable_until_msec = Time.get_ticks_msec() \
 		+ int(Constants.PLAYER_INVULNERABLE_SECS * 1000.0)
+	$Burst.restart()
 	hit.emit()
 
 func _is_invulnerable() -> bool:

@@ -11,6 +11,7 @@ const PLAYER_INVULNERABLE_SECS: float = 1.5
 const COIN_VALUE: int = 10
 const COIN_SPAWN_SECS: float = 4.0
 const COIN_LIFETIME_SECS: float = 10.0
+const COIN_BURST_SECS: float = 0.6
 const MAX_COINS: int = 3
 
 const ENEMY_SPEED_BASE: float = 120.0

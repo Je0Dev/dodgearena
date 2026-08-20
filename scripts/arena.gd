@@ -4,11 +4,13 @@ extends Node2D
 ## the game-over/restart flow. Stays responsive while paused so R restarts.
 
 var _scoring := Scoring.new()
+var _high_score := HighScore.new()
 
 @onready var _hud: CanvasLayer = $HUD
 @onready var _player: CharacterBody2D = $Player
 @onready var _spawner: EnemySpawner = $Spawner
 @onready var _coin_spawner: CoinSpawner = $CoinSpawner
+@onready var _camera: Camera2D = $Camera2D
 @onready var _game_over_layer: CanvasLayer = $GameOver
 
 func _ready() -> void:
@@ -26,13 +28,18 @@ func _process(_delta: float) -> void:
 		_restart()
 
 func _on_player_hit() -> void:
+	_camera.shake(0.5)
 	_scoring.lose_life()
 
 func _on_coin_collected() -> void:
 	_scoring.add_score(Constants.COIN_VALUE)
 
 func _on_game_over() -> void:
-	_game_over_layer.show_score(_scoring.score)
+	var best := _high_score.load_best()
+	if _scoring.score > best:
+		best = _scoring.score
+		_high_score.save_best(best)
+	_game_over_layer.show_score(_scoring.score, best)
 	get_tree().paused = true
 
 func _restart() -> void:
