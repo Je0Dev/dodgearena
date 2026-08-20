@@ -33,3 +33,5 @@ project adheres to [Semantic Versioning](https://semver.org/).
   respawns the player for a fresh run.
 - Polish: best-score persistence (`HighScore`, GUT-tested), a decaying camera
   shake on player hits, and particle bursts on hits and coin pickups.
+- Title screen: shows the game name, controls hint, and best score; Enter
+  switches to the arena scene.
