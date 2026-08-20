@@ -11,3 +11,6 @@ project adheres to [Semantic Versioning](https://semver.org/).
 - Project scaffold: Godot 4.7 `.gitignore` and initial commit.
 - Project documentation: README, AGENTS, CONSTRAINTS, CONTRIBUTING, PLAN,
   this changelog, and the MIT license.
+- Godot project scaffold: `project.godot` (1280x720, GL Compatibility, input
+  map for WASD/arrows), placeholder icon, main scene, folder layout, and
+  `constants.gd` as the single home for tuning numbers.
