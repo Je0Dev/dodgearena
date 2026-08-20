@@ -24,3 +24,7 @@ project adheres to [Semantic Versioning](https://semver.org/).
   GUT test suite for the difficulty ramp.
 - Player damage: a `HurtBox` `Area2D` detects enemies and gives the player a
   short invulnerability window with a blink effect.
+- Scoring: a pure, GUT-tested `Scoring` module (score/lives/game-over state)
+  that emits signals; coins (`Area2D`) scatter around the arena and add score.
+- HUD: a `CanvasLayer` with score and lives labels driven by the Scoring
+  signals, wired together by the arena script.
