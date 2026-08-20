@@ -47,10 +47,12 @@ difficulty), then the implementations that make them pass. Scripts stay
 ## 7. Game over / restart (done)
 - [x] Game over screen with final score; pauses the run
 - [x] `R` restarts: score/lives reset, enemies and coins cleared, player respawns
-- [ ] Best score persisted to a file (moved to polish)
+- [x] Best score persisted to a file (GUT-tested `HighScore`)
 
-## 8. Polish
-- [ ] Particles, screen shake on hit, coin pickup sparkle
+## 8. Polish (done)
+- [x] Camera shake on player hits
+- [x] Particle bursts on hits and coin pickups
+- [x] Best score shown on the game over screen
 - [ ] Title screen
 - [ ] README screenshots
 
