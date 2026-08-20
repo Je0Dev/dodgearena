@@ -1,8 +1,57 @@
-[gd_scene load_steps=2 format=3 uid="uid://barena0000000scaffold"]
+[gd_scene load_steps=6 format=3 uid="uid://barena0000000scaffold"]
 
 [ext_resource type="PackedScene" path="res://scenes/player.tscn" id="1"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_top"]
+size = Vector2(1280, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bottom"]
+size = Vector2(1280, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_left"]
+size = Vector2(20, 720)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_right"]
+size = Vector2(20, 720)
+
 [node name="Arena" type="Node2D"]
+
+[node name="BorderTop" type="Polygon2D" parent="."]
+color = Color(0.22, 0.22, 0.32, 1)
+polygon = PackedVector2Array(0, 0, 1280, 0, 1280, 20, 0, 20)
+
+[node name="BorderBottom" type="Polygon2D" parent="."]
+color = Color(0.22, 0.22, 0.32, 1)
+polygon = PackedVector2Array(0, 700, 1280, 700, 1280, 720, 0, 720)
+
+[node name="BorderLeft" type="Polygon2D" parent="."]
+color = Color(0.22, 0.22, 0.32, 1)
+polygon = PackedVector2Array(0, 0, 20, 0, 20, 720, 0, 720)
+
+[node name="BorderRight" type="Polygon2D" parent="."]
+color = Color(0.22, 0.22, 0.32, 1)
+polygon = PackedVector2Array(1260, 0, 1280, 0, 1280, 720, 1260, 720)
+
+[node name="Walls" type="StaticBody2D" parent="."]
+
+[node name="Top" type="CollisionShape2D" parent="Walls"]
+position = Vector2(640, 10)
+shape = SubResource("RectangleShape2D_top")
+
+[node name="Bottom" type="CollisionShape2D" parent="Walls"]
+position = Vector2(640, 710)
+shape = SubResource("RectangleShape2D_bottom")
+
+[node name="Left" type="CollisionShape2D" parent="Walls"]
+position = Vector2(10, 360)
+shape = SubResource("RectangleShape2D_left")
+
+[node name="Right" type="CollisionShape2D" parent="Walls"]
+position = Vector2(1270, 360)
+shape = SubResource("RectangleShape2D_right")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(640, 360)
 
 [node name="Player" parent="." instance=ExtResource("1")]
 position = Vector2(640, 360)

@@ -16,3 +16,5 @@ project adheres to [Semantic Versioning](https://semver.org/).
   `constants.gd` as the single home for tuning numbers.
 - Player: a `CharacterBody2D` with WASD/arrow movement, wall collision ready,
   and a diamond body that rotates to face the movement direction.
+- World: a fixed 1280x720 arena with four `StaticBody2D` walls, a visible
+  border, a static `Camera2D`, and a dark background clear color.
