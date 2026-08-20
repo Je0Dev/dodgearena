@@ -38,11 +38,11 @@ difficulty), then the implementations that make them pass. Scripts stay
 - [x] `spawner` node: `Timer` driven by `difficulty.gd`, more enemies over time
 - [x] Player hit: lose a life, brief invulnerability blink
 
-## 6. Coins, score & HUD (test-first)
-- [ ] `tests/test_scoring.gd`: coin value, hit deduction, score clamp (GUT)
-- [ ] `scoring.gd` (pure `RefCounted`): score/lives state + signals
-- [ ] `coin.tscn` (`Area2D`): spawns around the arena, despawns on timeout
-- [ ] `hud.tscn` (`CanvasLayer`): score + lives labels fed by signals
+## 6. Coins, score & HUD (done)
+- [x] `tests/test_scoring.gd`: coin value, hit deduction, score clamp (GUT)
+- [x] `scoring.gd` (pure `RefCounted`): score/lives state + signals
+- [x] `coin.tscn` (`Area2D`): spawns around the arena, despawns on timeout
+- [x] `hud.tscn` (`CanvasLayer`): score + lives labels fed by signals
 
 ## 7. Game over / restart
 - [ ] Game over screen, `R` to restart, best score persisted to a file
