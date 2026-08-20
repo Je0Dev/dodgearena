@@ -1,3 +1,4 @@
+class_name Constants
 extends RefCounted
 
 ## Central home for gameplay tuning numbers. Tweak the game here.
