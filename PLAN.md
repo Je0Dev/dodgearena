@@ -16,20 +16,20 @@ difficulty), then the implementations that make them pass. Scripts stay
 ## 1. Project docs (done)
 - [x] README, AGENTS, CONSTRAINTS, CONTRIBUTING, PLAN, CHANGELOG, LICENSE (MIT)
 
-## 2. Project scaffold
-- [ ] `project.godot`: window size, main scene, input map
+## 2. Project scaffold (done)
+- [x] `project.godot`: window size, main scene, input map
       (`move_up`/`move_down`/`move_left`/`move_right`)
-- [ ] Folder layout `scenes/`, `scripts/`, `tests/`, `assets/`
-- [ ] `constants.gd`: arena size, player speed, lives, coin value
+- [x] Folder layout `scenes/`, `scripts/`, `tests/`, `assets/`
+- [x] `constants.gd`: arena size, player speed, lives, coin value
 
-## 3. Player
-- [ ] `player.tscn` (`CharacterBody2D` + `CollisionShape2D` + placeholder)
-- [ ] `player.gd`: WASD/arrow movement via `_physics_process` + `move_and_slide`
-- [ ] Face movement direction; stay inside the arena walls
+## 3. Player (done)
+- [x] `player.tscn` (`CharacterBody2D` + `CollisionShape2D` + placeholder)
+- [x] `player.gd`: WASD/arrow movement via `_physics_process` + `move_and_slide`
+- [x] Face movement direction; stay inside the arena walls
 
-## 4. World
-- [ ] `arena.tscn`: background, four `StaticBody2D` walls, `Camera2D`
-- [ ] Main scene wiring arena + player + HUD
+## 4. World (done)
+- [x] `arena.tscn`: background, four `StaticBody2D` walls, `Camera2D`
+- [x] Main scene wiring arena + player + HUD
 
 ## 5. Enemies (test-first)
 - [ ] `tests/test_difficulty.gd`: spawn interval + speed ramp formulas (GUT)
