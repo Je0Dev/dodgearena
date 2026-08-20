@@ -14,3 +14,5 @@ project adheres to [Semantic Versioning](https://semver.org/).
 - Godot project scaffold: `project.godot` (1280x720, GL Compatibility, input
   map for WASD/arrows), placeholder icon, main scene, folder layout, and
   `constants.gd` as the single home for tuning numbers.
+- Player: a `CharacterBody2D` with WASD/arrow movement, wall collision ready,
+  and a diamond body that rotates to face the movement direction.
